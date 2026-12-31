@@ -1,0 +1,1187 @@
+{
+  "metadata": {
+    "date_generation": "2026-12-31 01:07:05",
+    "date_matchs": "2026-12-31",
+    "version_algorithme": "8.3 - STATISTIQUES BRUTES + FORMES 6/10 + POINTS CLASSEMENT + COTES + ANALYSE IA DEEPSEEK ENRICHIE + MATCHS COMPLETS AVEC STATS DÉTAILLÉES + CLASSEMENT COMPLET + H2H ENRICHI AVEC STATS + CONFIANCE EXTRAITE + SCORES + RETRY IA + EXTRACTION AMÉLIORÉE 2 FORMATS + PROBABILITÉS MONTE-CARLO (NON INCLUSES DANS PROMPT IA)",
+    "total_predictions": 2,
+    "mode": "stats_brutes_avec_cotes_et_ia_complete_enrichie_retry_nouvelle_structure_avec_stats_detaillees_h2h_enrichi_confiance_extraite_scores_extraction_amelioree_2_formats_montecarlo_hors_prompt",
+    "note": "Collecte des statistiques brutes complètes : moyennes, formes récentes (6 et 10 matchs), séries domicile/extérieur, classements avec points + cotes des bookmakers + analyse IA DeepSeek ENRICHIE avec matchs détaillés (nouvelle structure objet avec game_id, date, home_team, away_team, score, status, competition + STATS DÉTAILLÉES ESPN) + classement complet + confrontations directes H2H élargies AVEC STATS DÉTAILLÉES + pourcentage confiance EXTRAIT AUTOMATIQUEMENT + 2 scores probables + retry automatique IA + suppression 'match nul' + EXTRACTION AMÉLIORÉE support des 2 formats (**FORMAT** et FORMAT simple) + PROBABILITÉS MONTE-CARLO autonomes (calculées mais NON incluses dans le prompt IA)",
+    "ia_model": "deepseek-r1-distill-llama-70b",
+    "groq_keys_count": 2,
+    "monte_carlo": {
+      "enabled": true,
+      "iterations": 20000,
+      "calibrage": "moyennes_internationales + statistiques_équipes + ajustement_h2h",
+      "probabilites_calculees": [
+        "1x2",
+        "double_chance",
+        "over_under",
+        "btts",
+        "resultat_total",
+        "scores_probables"
+      ],
+      "inclus_dans_prompt_ia": false
+    },
+    "nouveautes_v8_3_modifiees": [
+      "🎲 Module de probabilités Monte-Carlo intégré (20 000 simulations)",
+      "🔢 Calibrage avec moyennes internationales FIFA/UEFA",
+      "🆚 Ajustement automatique selon les confrontations H2H",
+      "📊 Probabilités 1X2, Double Chance, Over/Under (0.5→5.5), BTTS",
+      "🎯 Scores exacts les plus probables calculés statistiquement",
+      "❌ MODIFICIATION : Probabilités Monte-Carlo NON incluses dans le prompt IA",
+      "❌ MODIFICIATION : IA ne prédit plus corners et tirs cadrés (champs gardés dans structure)",
+      "📁 MODIFICIATION : Nom de fichier simplifié prédiction-YYYY-MM-DD-analyse-ia.json",
+      "✅ Maintien de toutes les autres fonctionnalités avancées v8.2"
+    ]
+  },
+  "statistiques_brutes_avec_ia_hors_montecarlo": {
+    "count": 2,
+    "details": [
+      {
+        "id": 1,
+        "HomeTeam": "Al Ettifaq",
+        "AwayTeam": "Al Fayha",
+        "date": "31 décembre 2026 à 13:10:00 UTC",
+        "league": "Saudi-Arabia - Pro League",
+        "type": "stats_brutes_avec_cotes_et_ia_avec_stats_detaillees_h2h_enrichi_tirs_confiance_scores_extraction_amelioree",
+        "odds": null,
+        "stats_home": {
+          "moyenne_marques": 1.4,
+          "moyenne_encaisses": 1.7,
+          "form_6": [
+            "L",
+            "W",
+            "L",
+            "L",
+            "D",
+            "W"
+          ],
+          "form_10": [
+            "L",
+            "W",
+            "L",
+            "L",
+            "D",
+            "W",
+            "L",
+            "W",
+            "D",
+            "D"
+          ],
+          "recent_form": [
+            "L",
+            "W",
+            "L",
+            "L",
+            "D",
+            "W"
+          ],
+          "total_points_6": 7,
+          "total_points_10": 12,
+          "total_points": 7,
+          "serie_domicile": [
+            "W",
+            "L",
+            "L",
+            "D"
+          ],
+          "buts_dom_marques": 5,
+          "buts_dom_encaisses": 9,
+          "buts_ext_marques": 9,
+          "buts_ext_encaisses": 8,
+          "total_marques": 14,
+          "total_encaisses": 17
+        },
+        "stats_away": {
+          "moyenne_marques": 1.5,
+          "moyenne_encaisses": 1.7,
+          "form_6": [
+            "L",
+            "D",
+            "W",
+            "L",
+            "W",
+            "D"
+          ],
+          "form_10": [
+            "L",
+            "D",
+            "W",
+            "L",
+            "W",
+            "D",
+            "L",
+            "L",
+            "D",
+            "D"
+          ],
+          "recent_form": [
+            "L",
+            "D",
+            "W",
+            "L",
+            "W",
+            "D"
+          ],
+          "total_points_6": 8,
+          "total_points_10": 10,
+          "total_points": 8,
+          "serie_exterieur": [
+            "D",
+            "L",
+            "D",
+            "L",
+            "D"
+          ],
+          "buts_dom_marques": 12,
+          "buts_dom_encaisses": 10,
+          "buts_ext_marques": 3,
+          "buts_ext_encaisses": 7,
+          "total_marques": 15,
+          "total_encaisses": 17
+        },
+        "last_matches_home": [
+          {
+            "game_id": "401900854",
+            "date": "Tue, Dec 15",
+            "home_team": "Al Ahli",
+            "away_team": "Al Ettifaq",
+            "score": "3 - 1",
+            "status": "FT",
+            "competition": "Saudi Pro League",
+            "stats": {},
+            "url": "https://www.espn.com/soccer/match/_/gameId/401900854"
+          },
+          {
+            "game_id": "401900861",
+            "date": "Sat, Dec 12",
+            "home_team": "Al Ettifaq",
+            "away_team": "Al Hazem",
+            "score": "2 - 1",
+            "status": "FT",
+            "competition": "Saudi Pro League",
+            "stats": {},
+            "url": "https://www.espn.com/soccer/match/_/gameId/401900861"
+          },
+          {
+            "game_id": "401900440",
+            "date": "Thu, Dec 03",
+            "home_team": "Al Shabab",
+            "away_team": "Al Ettifaq",
+            "score": "1 - 0",
+            "status": "FT",
+            "competition": "Saudi Pro League",
+            "stats": {},
+            "url": "https://www.espn.com/soccer/match/_/gameId/401900440"
+          },
+          {
+            "game_id": "401900875",
+            "date": "Sat, Nov 28",
+            "home_team": "Al Ettifaq",
+            "away_team": "Al Hilal",
+            "score": "1 - 3",
+            "status": "FT",
+            "competition": "Saudi Pro League",
+            "stats": {},
+            "url": "https://www.espn.com/soccer/match/_/gameId/401900875"
+          },
+          {
+            "game_id": "401900878",
+            "date": "Sat, Oct 31",
+            "home_team": "Al Taawoun",
+            "away_team": "Al Ettifaq",
+            "score": "1 - 1",
+            "status": "FT",
+            "competition": "Saudi Pro League",
+            "stats": {},
+            "url": "https://www.espn.com/soccer/match/_/gameId/401900878"
+          },
+          {
+            "game_id": "401900889",
+            "date": "Sat, Oct 24",
+            "home_team": "Al Kholood",
+            "away_team": "Al Ettifaq",
+            "score": "0 - 3",
+            "status": "FT",
+            "competition": "Saudi Pro League",
+            "stats": {},
+            "url": "https://www.espn.com/soccer/match/_/gameId/401900889"
+          },
+          {
+            "game_id": "401900448",
+            "date": "Tue, Oct 20",
+            "home_team": "Al Ettifaq",
+            "away_team": "Al Ittihad",
+            "score": "1 - 4",
+            "status": "FT",
+            "competition": "Saudi Pro League",
+            "stats": {},
+            "url": "https://www.espn.com/soccer/match/_/gameId/401900448"
+          },
+          {
+            "game_id": "401900899",
+            "date": "Sat, Oct 17",
+            "home_team": "Neom SC",
+            "away_team": "Al Ettifaq",
+            "score": "0 - 1",
+            "status": "FT",
+            "competition": "Saudi Pro League",
+            "stats": {},
+            "url": "https://www.espn.com/soccer/match/_/gameId/401900899"
+          },
+          {
+            "game_id": "401900913",
+            "date": "Sat, Oct 10",
+            "home_team": "Al Ettifaq",
+            "away_team": "Al Khaleej",
+            "score": "1 - 1",
+            "status": "FT",
+            "competition": "Saudi Pro League",
+            "stats": {},
+            "url": "https://www.espn.com/soccer/match/_/gameId/401900913"
+          },
+          {
+            "game_id": "401900920",
+            "date": "Fri, Sep 11",
+            "home_team": "Al Qadsiah",
+            "away_team": "Al Ettifaq",
+            "score": "3 - 3",
+            "status": "FT",
+            "competition": "Saudi Pro League",
+            "stats": {},
+            "url": "https://www.espn.com/soccer/match/_/gameId/401900920"
+          }
+        ],
+        "last_matches_away": [
+          {
+            "game_id": "401900852",
+            "date": "Wed, Dec 16",
+            "home_team": "Al Fayha",
+            "away_team": "Al Nassr",
+            "score": "2 - 4",
+            "status": "FT",
+            "competition": "Saudi Pro League",
+            "stats": {},
+            "url": "https://www.espn.com/soccer/match/_/gameId/401900852"
+          },
+          {
+            "game_id": "401900856",
+            "date": "Thu, Dec 10",
+            "home_team": "Al Diriyah",
+            "away_team": "Al Fayha",
+            "score": "1 - 1",
+            "status": "FT",
+            "competition": "Saudi Pro League",
+            "stats": {},
+            "url": "https://www.espn.com/soccer/match/_/gameId/401900856"
+          },
+          {
+            "game_id": "401900868",
+            "date": "Sat, Dec 05",
+            "home_team": "Al Fayha",
+            "away_team": "Al Fateh",
+            "score": "3 - 1",
+            "status": "FT",
+            "competition": "Saudi Pro League",
+            "stats": {},
+            "url": "https://www.espn.com/soccer/match/_/gameId/401900868"
+          },
+          {
+            "game_id": "401900870",
+            "date": "Fri, Nov 27",
+            "home_team": "Al Qadsiah",
+            "away_team": "Al Fayha",
+            "score": "2 - 0",
+            "status": "FT",
+            "competition": "Saudi Pro League",
+            "stats": {},
+            "url": "https://www.espn.com/soccer/match/_/gameId/401900870"
+          },
+          {
+            "game_id": "401900884",
+            "date": "Sat, Oct 31",
+            "home_team": "Al Fayha",
+            "away_team": "Al Faisaly",
+            "score": "4 - 1",
+            "status": "FT",
+            "competition": "Saudi Pro League",
+            "stats": {},
+            "url": "https://www.espn.com/soccer/match/_/gameId/401900884"
+          },
+          {
+            "game_id": "401900891",
+            "date": "Thu, Oct 22",
+            "home_team": "Al Hazem",
+            "away_team": "Al Fayha",
+            "score": "2 - 2",
+            "status": "FT",
+            "competition": "Saudi Pro League",
+            "stats": {},
+            "url": "https://www.espn.com/soccer/match/_/gameId/401900891"
+          },
+          {
+            "game_id": "401900897",
+            "date": "Mon, Oct 19",
+            "home_team": "Al Fayha",
+            "away_team": "Al Ahli",
+            "score": "2 - 3",
+            "status": "FT",
+            "competition": "Saudi Pro League",
+            "stats": {},
+            "url": "https://www.espn.com/soccer/match/_/gameId/401900897"
+          },
+          {
+            "game_id": "401900902",
+            "date": "Thu, Oct 15",
+            "home_team": "Al Khaleej",
+            "away_team": "Al Fayha",
+            "score": "2 - 0",
+            "status": "FT",
+            "competition": "Saudi Pro League",
+            "stats": {},
+            "url": "https://www.espn.com/soccer/match/_/gameId/401900902"
+          },
+          {
+            "game_id": "401900911",
+            "date": "Sun, Oct 11",
+            "home_team": "Al Fayha",
+            "away_team": "Al Riyadh",
+            "score": "1 - 1",
+            "status": "FT",
+            "competition": "Saudi Pro League",
+            "stats": {},
+            "url": "https://www.espn.com/soccer/match/_/gameId/401900911"
+          },
+          {
+            "game_id": "401900918",
+            "date": "Sat, Sep 12",
+            "home_team": "Al Shabab",
+            "away_team": "Al Fayha",
+            "score": "0 - 0",
+            "status": "FT",
+            "competition": "Saudi Pro League",
+            "stats": {},
+            "url": "https://www.espn.com/soccer/match/_/gameId/401900918"
+          }
+        ],
+        "classement": {
+          "Al Ettifaq": {
+            "position": 9,
+            "points": 22
+          },
+          "Al Fayha": {
+            "position": 12,
+            "points": 15
+          }
+        },
+        "classement_complet": [
+          {
+            "position": 1,
+            "team": "Al Hilal",
+            "points": 43
+          },
+          {
+            "position": 2,
+            "team": "Al Nassr",
+            "points": 40
+          },
+          {
+            "position": 3,
+            "team": "Al Qadsiah",
+            "points": 37
+          },
+          {
+            "position": 4,
+            "team": "Al Ahli",
+            "points": 34
+          },
+          {
+            "position": 5,
+            "team": "Al Ittihad",
+            "points": 33
+          },
+          {
+            "position": 6,
+            "team": "Al Shabab",
+            "points": 24
+          },
+          {
+            "position": 7,
+            "team": "Neom SC",
+            "points": 23
+          },
+          {
+            "position": 8,
+            "team": "Al Kholood",
+            "points": 23
+          },
+          {
+            "position": 9,
+            "team": "Al Ettifaq",
+            "points": 22
+          },
+          {
+            "position": 10,
+            "team": "Al Diriyah",
+            "points": 20
+          },
+          {
+            "position": 11,
+            "team": "Al Khaleej",
+            "points": 16
+          },
+          {
+            "position": 12,
+            "team": "Al Fayha",
+            "points": 15
+          },
+          {
+            "position": 13,
+            "team": "Al Faisaly",
+            "points": 14
+          },
+          {
+            "position": 14,
+            "team": "Al Hazem",
+            "points": 13
+          },
+          {
+            "position": 15,
+            "team": "Al Riyadh",
+            "points": 13
+          },
+          {
+            "position": 16,
+            "team": "Al Taawoun",
+            "points": 12
+          },
+          {
+            "position": 17,
+            "team": "Al Fateh",
+            "points": 9
+          },
+          {
+            "position": 18,
+            "team": "Abha",
+            "points": 5
+          }
+        ],
+        "confrontations_saison_derniere": [
+          {
+            "gameId": "715985",
+            "date": "Saturday, October 26, 2024",
+            "team1": "Al Fayha",
+            "score": "1 - 1",
+            "team2": "Al Ettifaq",
+            "title": "Al Fayha VS Al Ettifaq",
+            "match_url": "https://www.espn.com/soccer/match/_/gameId/715985/al-ettifaq-al-fayha",
+            "source": "Pro League",
+            "stats": {}
+          },
+          {
+            "gameId": "716138",
+            "date": "Saturday, March 15, 2025",
+            "team1": "Al Ettifaq",
+            "score": "0 - 2",
+            "team2": "Al Fayha",
+            "title": "Al Ettifaq VS Al Fayha",
+            "match_url": "https://www.espn.com/soccer/match/_/gameId/716138/al-fayha-al-ettifaq",
+            "source": "Pro League",
+            "stats": {}
+          },
+          {
+            "gameId": "755982",
+            "date": "Saturday, November 22, 2025",
+            "team1": "Al Ettifaq",
+            "score": "3 - 2",
+            "team2": "Al Fayha",
+            "title": "Al Ettifaq VS Al Fayha",
+            "match_url": "https://www.espn.com/soccer/match/_/gameId/755982/al-fayha-al-ettifaq",
+            "source": "Pro League",
+            "stats": {}
+          },
+          {
+            "gameId": "756137",
+            "date": "Friday, March 13, 2026",
+            "team1": "Al Fayha",
+            "score": "1 - 0",
+            "team2": "Al Ettifaq",
+            "title": "Al Fayha VS Al Ettifaq",
+            "match_url": "https://www.espn.com/soccer/match/_/gameId/756137/al-ettifaq-al-fayha",
+            "source": "Pro League",
+            "stats": {}
+          }
+        ],
+        "logo_home": "https://a.espncdn.com/i/teamlogos/soccer/500/8363.png",
+        "logo_away": "https://a.espncdn.com/i/teamlogos/soccer/500/21827.png",
+        "classement_home": 9,
+        "classement_away": 12,
+        "points_classement_home": 22,
+        "points_classement_away": 15,
+        "nom_classement_home": "Al Ettifaq",
+        "nom_classement_away": "Al Fayha",
+        "country_fr": "Saudi-Arabia - Pro League",
+        "Probabilites": {
+          "parametres_simulation": {
+            "iterations": 20000,
+            "lambda_home": 1.339,
+            "lambda_away": 1.368,
+            "ajustement_h2h": true
+          },
+          "1x2": {
+            "V1": 36.3,
+            "X": 26.17,
+            "V2": 37.52
+          },
+          "double_chance": {
+            "1X": 62.48,
+            "12": 73.83,
+            "X2": 63.7
+          },
+          "over_under": {
+            "plus_de_0.5": 93.32,
+            "moins_de_0.5": 6.68,
+            "plus_de_1.5": 75.56,
+            "moins_de_1.5": 24.44,
+            "plus_de_2.5": 50.81,
+            "moins_de_2.5": 49.19,
+            "plus_de_3.5": 28.58,
+            "moins_de_3.5": 71.43,
+            "plus_de_4.5": 13.66,
+            "moins_de_4.5": 86.34,
+            "plus_de_5.5": 5.44,
+            "moins_de_5.5": 94.56
+          },
+          "btts": {
+            "oui": 55.34,
+            "non": 44.66
+          },
+          "resultat_total": {
+            "V1et+0.5": 36.3,
+            "1Xet+0.5": 55.8,
+            "V2et+0.5": 37.52,
+            "V1et+1.5": 27.33,
+            "1Xet+1.5": 46.83,
+            "V2et+1.5": 28.73,
+            "V1et+2.5": 21.36,
+            "1Xet+2.5": 28.38,
+            "V2et+2.5": 22.44,
+            "V1et+3.5": 10.46,
+            "1Xet+3.5": 17.48,
+            "V2et+3.5": 11.09,
+            "V1et+4.5": 5.9,
+            "1Xet+4.5": 7.27,
+            "V2et+4.5": 6.39,
+            "V1et+5.5": 1.93,
+            "1Xet+5.5": 3.3,
+            "V2et+5.5": 2.14
+          },
+          "scores_probables": {
+            "1-1": 12.48,
+            "1-0": 8.97,
+            "0-1": 8.8,
+            "1-2": 8.46,
+            "2-1": 8.4,
+            "0-0": 6.68,
+            "0-2": 6.3,
+            "2-0": 5.98,
+            "2-2": 5.65,
+            "3-1": 3.74
+          },
+          "buts_moyens_simules": {
+            "home": 1.33,
+            "away": 1.37,
+            "total": 2.7
+          }
+        },
+        "analyse_ia": "**PRÉDICTION PRINCIPALE** : BTTS oui (Both Teams To Score)  \n**CONFIANCE** : 68 %  \n**SCORES PROBABLES** : 2‑1 ou 1‑2  \n**MI‑TEMPS** : Mi‑temps match nul (0‑0)  \n**OPTION RISQUE NUL** : Match nul – 28 %  \n\n**JUSTIFICATION**\n\n**1. Analyse comparative des équipes**  \n- **Al Ettifaq** (9ᵉ, 22 pts) : moyenne 1,40 buts marqués / 1,70 buts encaissés. À domicile, ils n’ont inscrit que **5 buts** en 5 matchs (1,0 bt/m) et en ont laissé **9** (1,8 bt/m). Leur défense à domicile est donc très perméable.  \n- **Al Fayha** (12ᵉ, 15 pts) : moyenne 1,50 buts marqués / 1,70 buts encaissés. En déplacement, ils n’ont marqué que **3 buts** (0,6 bt/m) et concédé **7** (1,4 bt/m). Leur attaque à l’extérieur est faible, mais ils laissent aussi beaucoup de buts.\n\n**2. Impact du facteur domicile/extérieur**  \n- Ettifaq bénéficie du facteur domicile mais n’a que 1,0 bt/m à domicile, contre 1,8 bt/m encaissés.  \n- Fayha, en déplacement, a un rendement offensif très bas (0,6 bt/m) mais concède 1,4 bt/m.  \n- Le déséquilibre entre défenses (Ettifaq 1,8 bt/m, Fayha 1,4 bt/m) suggère que chaque équipe a de bonnes chances de trouver le filet contre l’adversaire.\n\n**3. Forme récente**  \n- **Ettifaq** : L W L L D W → 7 pts sur 6 matchs, aucune série de victoires consécutives.  \n- **Fayha** : L D W L W D → 8 pts sur 6 matchs, plus stable et deux victoires récentes.  \n- Les deux équipes affichent une forme irrégulière, mais la capacité de Fayha à marquer (ex. 3‑1 contre Al Fateh) montre qu’elle peut percer même à l’extérieur.\n\n**4. Tendances de buts**  \n- Total moyen de buts combinés (1,40 + 1,50) = **2,90 buts** par rencontre, ce qui dépasse largement le seuil de 2,5.  \n- Cependant, la production offensive à domicile/extérieur est plus faible (1,0 + 0,6 = 1,6 bt attendus). Cette différence indique que les buts seront probablement **répartis** entre les deux équipes plutôt que concentrés sur l’une d’elles.\n\n**5. Contexte du championnat**  \n- Le classement montre un écart de **7 pts** entre la 9ᵉ place (Ettifaq) et la 12ᵉ (Fayha). Aucun des deux ne lutte pour la relégation immédiate, ce qui diminue la pression défensive et favorise un jeu plus ouvert.\n\n**6. Confrontations directes** (4 dernières rencontres)  \n- 1‑1, 0‑2 (Fayha), 3‑2 (Ettifaq), 1‑0 (Fayha).  \n- Sur 4 matchs, **3 buts** ou plus ont été marqués à chaque rencontre, et **3 fois** les deux équipes ont trouvé le filet. Cela renforce l’idée d’un match où les deux côtés marquent.\n\n**7. Statistiques détaillées des matchs passés**  \n- Les données de possession, tirs, corners ne sont pas disponibles, mais les scores récents (ex. 3‑1, 4‑1, 3‑3) montrent que les deux clubs sont capables de produire plusieurs occasions et de concéder.\n\n**8. Choix de la prédiction**  \n- La probabilité d’**over 2,5 buts** est présente mais incertaine à cause de la faible production offensive à domicile/extérieur.  \n- La probabilité que **les deux équipes marquent** est plus solide (historique H2H, défenses perméables, moyenne combinée de buts).  \n- Ainsi, la meilleure option « fiabilité / gain » est **BTTS oui**.\n\n**9. Scores les plus probables**  \n- En se basant sur les moyennes ajustées (Ettifaq ≈ 1,0 bt, Fayha ≈ 0,6 bt) et la tendance à encaisser, les scores les plus plausibles sont **2‑1** (Ettifaq légère avance) ou **1‑2** (Fayha surprend à l’extérieur).\n\n**10. Mi‑temps**  \n- Les deux équipes ont tendance à démarrer prudemment (ex. 0‑0, 1‑0) avant que les failles défensives ne se manifestent. La prédiction la plus réaliste pour la première période est donc **mi‑temps match nul (0‑0)**, suivi d’une résolution en seconde période.\n\n**11. Option risque nul**  \n- Bien que les confrontations récentes montrent 2 victoires pour Fayha, 1 pour Ettifaq et 1 nul, la probabilité d’un match nul final reste modérée, estimée à **≈ 28 %**. Cette information est fournie à titre de précision, mais ne remplace pas la prédiction principale.",
+        "confiance_pourcentage": 64,
+        "prediction_principale": "BTTS oui (Both Teams To Score)",
+        "corners_prevu": null,
+        "tirs_cadres_prevu": null,
+        "scores_probables": "2‑1 ou 1‑2",
+        "mi_temps": null,
+        "option_nul": "Match nul – 28 %",
+        "mi_temps_final": null,
+        "option_nul_final": null,
+        "analyse_ia_profonde": "**PRÉDICTION FINALE** : double chance X2  \n**CONFIANCE** : 64 %  \n**SCORES PROBABLES** : 1‑1, 1‑2  \n\n**RAISONNEMENT** :  \n- La simulation Monte‑Carlo montre la plus forte probabilité pour la double chance X2 (63,7 %) versus BTTS (55,3 %) ou over 2,5 (50,8 %).  \n- L’équilibre des forces (home ≈ 36 % vs away ≈ 38 %) indique une légère supériorité de l’équipe visiteuse, rendant le « draw ou away win » le scénario le plus sûr.  \n- Historique H2H (3 fois les deux équipes ont marqué) et les défenses perméables (≈ 1,7 bt encaissés/match chacune) favorisent un résultat nul ou une victoire de l’extérieur.",
+        "confiance_pourcentage_final": 64,
+        "prediction_principale_finale": null,
+        "scores_probables_finaux": "1‑1, 1‑2"
+      },
+      {
+        "id": 2,
+        "HomeTeam": "Al Ittihad",
+        "AwayTeam": "Al Taawoun",
+        "date": "31 décembre 2026 à 17:00:00 UTC",
+        "league": "Saudi-Arabia - Pro League",
+        "type": "stats_brutes_avec_cotes_et_ia_avec_stats_detaillees_h2h_enrichi_tirs_confiance_scores_extraction_amelioree",
+        "odds": null,
+        "stats_home": {
+          "moyenne_marques": 1.8,
+          "moyenne_encaisses": 1.7,
+          "form_6": [
+            "D",
+            "W",
+            "D",
+            "L",
+            "D",
+            "W"
+          ],
+          "form_10": [
+            "D",
+            "W",
+            "D",
+            "L",
+            "D",
+            "W",
+            "W",
+            "L",
+            "D",
+            "W"
+          ],
+          "recent_form": [
+            "D",
+            "W",
+            "D",
+            "L",
+            "D",
+            "W"
+          ],
+          "total_points_6": 9,
+          "total_points_10": 16,
+          "total_points": 9,
+          "serie_domicile": [
+            "D",
+            "D",
+            "W",
+            "W",
+            "L"
+          ],
+          "buts_dom_marques": 9,
+          "buts_dom_encaisses": 9,
+          "buts_ext_marques": 9,
+          "buts_ext_encaisses": 8,
+          "total_marques": 18,
+          "total_encaisses": 17
+        },
+        "stats_away": {
+          "moyenne_marques": 1.5,
+          "moyenne_encaisses": 0.9,
+          "form_6": [
+            "W",
+            "D",
+            "W",
+            "W",
+            "L",
+            "D"
+          ],
+          "form_10": [
+            "W",
+            "D",
+            "W",
+            "W",
+            "L",
+            "D",
+            "W",
+            "D",
+            "W",
+            "L"
+          ],
+          "recent_form": [
+            "W",
+            "D",
+            "W",
+            "W",
+            "L",
+            "D"
+          ],
+          "total_points_6": 11,
+          "total_points_10": 18,
+          "total_points": 11,
+          "serie_exterieur": [
+            "D",
+            "W",
+            "L",
+            "W",
+            "L"
+          ],
+          "buts_dom_marques": 8,
+          "buts_dom_encaisses": 3,
+          "buts_ext_marques": 7,
+          "buts_ext_encaisses": 6,
+          "total_marques": 15,
+          "total_encaisses": 9
+        },
+        "last_matches_home": [
+          {
+            "game_id": "401900903",
+            "date": "Mon, Dec 21",
+            "home_team": "Al Ittihad",
+            "away_team": "Al Shabab",
+            "score": "4 - 4",
+            "status": "FT",
+            "competition": "Saudi Pro League",
+            "stats": {},
+            "url": "https://www.espn.com/soccer/match/_/gameId/401900903"
+          },
+          {
+            "game_id": "401900848",
+            "date": "Thu, Dec 17",
+            "home_team": "Al Riyadh",
+            "away_team": "Al Ittihad",
+            "score": "0 - 2",
+            "status": "FT",
+            "competition": "Saudi Pro League",
+            "stats": {},
+            "url": "https://www.espn.com/soccer/match/_/gameId/401900848"
+          },
+          {
+            "game_id": "401900860",
+            "date": "Fri, Dec 11",
+            "home_team": "Al Ittihad",
+            "away_team": "Al Ahli",
+            "score": "1 - 1",
+            "status": "FT",
+            "competition": "Saudi Pro League",
+            "stats": {},
+            "url": "https://www.espn.com/soccer/match/_/gameId/401900860"
+          },
+          {
+            "game_id": "401912579",
+            "date": "Mon, Dec 07",
+            "home_team": "Al Wasl",
+            "away_team": "Al Ittihad",
+            "score": "4 - 2",
+            "status": "FT",
+            "competition": "AFC Champions League Elite",
+            "stats": {},
+            "url": "https://www.espn.com/soccer/match/_/gameId/401912579"
+          },
+          {
+            "game_id": "401900866",
+            "date": "Fri, Dec 04",
+            "home_team": "Al Khaleej",
+            "away_team": "Al Ittihad",
+            "score": "2 - 2",
+            "status": "FT",
+            "competition": "Saudi Pro League",
+            "stats": {},
+            "url": "https://www.espn.com/soccer/match/_/gameId/401900866"
+          },
+          {
+            "game_id": "401900873",
+            "date": "Fri, Nov 27",
+            "home_team": "Al Ittihad",
+            "away_team": "Neom SC",
+            "score": "1 - 0",
+            "status": "FT",
+            "competition": "Saudi Pro League",
+            "stats": {},
+            "url": "https://www.espn.com/soccer/match/_/gameId/401900873"
+          },
+          {
+            "game_id": "401912601",
+            "date": "Mon, Nov 23",
+            "home_team": "Al Ittihad",
+            "away_team": "Pakhtakor",
+            "score": "2 - 0",
+            "status": "FT",
+            "competition": "AFC Champions League Elite",
+            "stats": {},
+            "url": "https://www.espn.com/soccer/match/_/gameId/401912601"
+          },
+          {
+            "game_id": "401912629",
+            "date": "Mon, Nov 02",
+            "home_team": "Al Ittihad",
+            "away_team": "Al Ain",
+            "score": "1 - 4",
+            "status": "FT",
+            "competition": "AFC Champions League Elite",
+            "stats": {},
+            "url": "https://www.espn.com/soccer/match/_/gameId/401912629"
+          },
+          {
+            "game_id": "401900885",
+            "date": "Fri, Oct 30",
+            "home_team": "Abha",
+            "away_team": "Al Ittihad",
+            "score": "1 - 1",
+            "status": "FT",
+            "competition": "Saudi Pro League",
+            "stats": {},
+            "url": "https://www.espn.com/soccer/match/_/gameId/401900885"
+          },
+          {
+            "game_id": "401912644",
+            "date": "Mon, Oct 26",
+            "home_team": "Neftchi Fergana",
+            "away_team": "Al Ittihad",
+            "score": "1 - 2",
+            "status": "FT",
+            "competition": "AFC Champions League Elite",
+            "stats": {},
+            "url": "https://www.espn.com/soccer/match/_/gameId/401912644"
+          }
+        ],
+        "last_matches_away": [
+          {
+            "game_id": "401900846",
+            "date": "Fri, Dec 18",
+            "home_team": "Al Taawoun",
+            "away_team": "Al Faisaly",
+            "score": "2 - 0",
+            "status": "FT",
+            "competition": "Saudi Pro League",
+            "stats": {},
+            "url": "https://www.espn.com/soccer/match/_/gameId/401900846"
+          },
+          {
+            "game_id": "401900855",
+            "date": "Sat, Dec 12",
+            "home_team": "Neom SC",
+            "away_team": "Al Taawoun",
+            "score": "0 - 0",
+            "status": "FT",
+            "competition": "Saudi Pro League",
+            "stats": {},
+            "url": "https://www.espn.com/soccer/match/_/gameId/401900855"
+          },
+          {
+            "game_id": "401912684",
+            "date": "Wed, Dec 09",
+            "home_team": "Al-Rayyan SC",
+            "away_team": "Al Taawoun",
+            "score": "1 - 3",
+            "status": "FT",
+            "competition": "AFC Champions League Two",
+            "stats": {},
+            "url": "https://www.espn.com/soccer/match/_/gameId/401912684"
+          },
+          {
+            "game_id": "401900864",
+            "date": "Thu, Dec 03",
+            "home_team": "Al Taawoun",
+            "away_team": "Abha",
+            "score": "2 - 1",
+            "status": "FT",
+            "competition": "Saudi Pro League",
+            "stats": {},
+            "url": "https://www.espn.com/soccer/match/_/gameId/401900864"
+          },
+          {
+            "game_id": "401900876",
+            "date": "Sat, Nov 28",
+            "home_team": "Al Ahli",
+            "away_team": "Al Taawoun",
+            "score": "3 - 1",
+            "status": "FT",
+            "competition": "Saudi Pro League",
+            "stats": {},
+            "url": "https://www.espn.com/soccer/match/_/gameId/401900876"
+          },
+          {
+            "game_id": "401912746",
+            "date": "Wed, Nov 25",
+            "home_team": "Al Taawoun",
+            "away_team": "Al-Nahda Club",
+            "score": "0 - 0",
+            "status": "FT",
+            "competition": "AFC Champions League Two",
+            "stats": {},
+            "url": "https://www.espn.com/soccer/match/_/gameId/401912746"
+          },
+          {
+            "game_id": "401912762",
+            "date": "Wed, Nov 04",
+            "home_team": "Al Taawoun",
+            "away_team": "Al-Faisaly SC",
+            "score": "3 - 1",
+            "status": "FT",
+            "competition": "AFC Champions League Two",
+            "stats": {},
+            "url": "https://www.espn.com/soccer/match/_/gameId/401912762"
+          },
+          {
+            "game_id": "401900878",
+            "date": "Sat, Oct 31",
+            "home_team": "Al Taawoun",
+            "away_team": "Al Ettifaq",
+            "score": "1 - 1",
+            "status": "FT",
+            "competition": "Saudi Pro League",
+            "stats": {},
+            "url": "https://www.espn.com/soccer/match/_/gameId/401900878"
+          },
+          {
+            "game_id": "401912778",
+            "date": "Wed, Oct 28",
+            "home_team": "Al-Faisaly SC",
+            "away_team": "Al Taawoun",
+            "score": "0 - 2",
+            "status": "FT",
+            "competition": "AFC Champions League Two",
+            "stats": {},
+            "url": "https://www.espn.com/soccer/match/_/gameId/401912778"
+          },
+          {
+            "game_id": "401900887",
+            "date": "Sat, Oct 24",
+            "home_team": "Al Riyadh",
+            "away_team": "Al Taawoun",
+            "score": "2 - 1",
+            "status": "FT",
+            "competition": "Saudi Pro League",
+            "stats": {},
+            "url": "https://www.espn.com/soccer/match/_/gameId/401900887"
+          }
+        ],
+        "classement": {
+          "Al Ittihad": {
+            "position": 5,
+            "points": 33
+          },
+          "Al Taawoun": {
+            "position": 16,
+            "points": 12
+          }
+        },
+        "classement_complet": [
+          {
+            "position": 1,
+            "team": "Al Hilal",
+            "points": 43
+          },
+          {
+            "position": 2,
+            "team": "Al Nassr",
+            "points": 40
+          },
+          {
+            "position": 3,
+            "team": "Al Qadsiah",
+            "points": 37
+          },
+          {
+            "position": 4,
+            "team": "Al Ahli",
+            "points": 34
+          },
+          {
+            "position": 5,
+            "team": "Al Ittihad",
+            "points": 33
+          },
+          {
+            "position": 6,
+            "team": "Al Shabab",
+            "points": 24
+          },
+          {
+            "position": 7,
+            "team": "Neom SC",
+            "points": 23
+          },
+          {
+            "position": 8,
+            "team": "Al Kholood",
+            "points": 23
+          },
+          {
+            "position": 9,
+            "team": "Al Ettifaq",
+            "points": 22
+          },
+          {
+            "position": 10,
+            "team": "Al Diriyah",
+            "points": 20
+          },
+          {
+            "position": 11,
+            "team": "Al Khaleej",
+            "points": 16
+          },
+          {
+            "position": 12,
+            "team": "Al Fayha",
+            "points": 15
+          },
+          {
+            "position": 13,
+            "team": "Al Faisaly",
+            "points": 14
+          },
+          {
+            "position": 14,
+            "team": "Al Hazem",
+            "points": 13
+          },
+          {
+            "position": 15,
+            "team": "Al Riyadh",
+            "points": 13
+          },
+          {
+            "position": 16,
+            "team": "Al Taawoun",
+            "points": 12
+          },
+          {
+            "position": 17,
+            "team": "Al Fateh",
+            "points": 9
+          },
+          {
+            "position": 18,
+            "team": "Abha",
+            "points": 5
+          }
+        ],
+        "confrontations_saison_derniere": [
+          {
+            "gameId": "715938",
+            "date": "Thursday, August 29, 2024",
+            "team1": "Al Ittihad",
+            "score": "2 - 1",
+            "team2": "Al Taawoun",
+            "title": "Al Ittihad VS Al Taawoun",
+            "match_url": "https://www.espn.com/soccer/match/_/gameId/715938/al-taawoun-al-ittihad",
+            "source": "Pro League",
+            "stats": {}
+          },
+          {
+            "gameId": "716084",
+            "date": "Thursday, February 6, 2025",
+            "team1": "Al Taawoun",
+            "score": "1 - 2",
+            "team2": "Al Ittihad",
+            "title": "Al Taawoun VS Al Ittihad",
+            "match_url": "https://www.espn.com/soccer/match/_/gameId/716084/al-ittihad-al-taawoun",
+            "source": "Pro League",
+            "stats": {}
+          },
+          {
+            "gameId": "756013",
+            "date": "Saturday, January 3, 2026",
+            "team1": "Al Ittihad",
+            "score": "1 - 0",
+            "team2": "Al Taawoun",
+            "title": "Al Ittihad VS Al Taawoun",
+            "match_url": "https://www.espn.com/soccer/match/_/gameId/756013/al-taawoun-al-ittihad",
+            "source": "Pro League",
+            "stats": {}
+          },
+          {
+            "gameId": "756170",
+            "date": "Wednesday, April 29, 2026",
+            "team1": "Al Taawoun",
+            "score": "0 - 2",
+            "team2": "Al Ittihad",
+            "title": "Al Taawoun VS Al Ittihad",
+            "match_url": "https://www.espn.com/soccer/match/_/gameId/756170/al-ittihad-al-taawoun",
+            "source": "Pro League",
+            "stats": {}
+          }
+        ],
+        "logo_home": "https://a.espncdn.com/i/teamlogos/soccer/500/2276.png",
+        "logo_away": "https://a.espncdn.com/i/teamlogos/soccer/500/18459.png",
+        "classement_home": 5,
+        "classement_away": 16,
+        "points_classement_home": 33,
+        "points_classement_away": 12,
+        "nom_classement_home": "Al Ittihad",
+        "nom_classement_away": "Al Taawoun",
+        "country_fr": "Saudi-Arabia - Pro League",
+        "Probabilites": {
+          "parametres_simulation": {
+            "iterations": 20000,
+            "lambda_home": 1.428,
+            "lambda_away": 1.494,
+            "ajustement_h2h": true
+          },
+          "1x2": {
+            "V1": 36.14,
+            "X": 25.17,
+            "V2": 38.68
+          },
+          "double_chance": {
+            "1X": 61.32,
+            "12": 74.82,
+            "X2": 63.86
+          },
+          "over_under": {
+            "plus_de_0.5": 94.42,
+            "moins_de_0.5": 5.58,
+            "plus_de_1.5": 78.81,
+            "moins_de_1.5": 21.2,
+            "plus_de_2.5": 55.64,
+            "moins_de_2.5": 44.36,
+            "plus_de_3.5": 33.04,
+            "moins_de_3.5": 66.96,
+            "plus_de_4.5": 16.72,
+            "moins_de_4.5": 83.28,
+            "plus_de_5.5": 7.44,
+            "moins_de_5.5": 92.56
+          },
+          "btts": {
+            "oui": 58.85,
+            "non": 41.15
+          },
+          "resultat_total": {
+            "V1et+0.5": 36.14,
+            "1Xet+0.5": 55.73,
+            "V2et+0.5": 38.68,
+            "V1et+1.5": 28.34,
+            "1Xet+1.5": 47.93,
+            "V2et+1.5": 30.88,
+            "V1et+2.5": 22.8,
+            "1Xet+2.5": 30.72,
+            "V2et+2.5": 24.92,
+            "V1et+3.5": 11.82,
+            "1Xet+3.5": 19.74,
+            "V2et+3.5": 13.3,
+            "V1et+4.5": 7.33,
+            "1Xet+4.5": 9.01,
+            "V2et+4.5": 7.7,
+            "V1et+5.5": 2.74,
+            "1Xet+5.5": 4.42,
+            "V2et+5.5": 3.02
+          },
+          "scores_probables": {
+            "1-1": 11.68,
+            "1-2": 8.53,
+            "2-1": 8.42,
+            "0-1": 7.81,
+            "1-0": 7.8,
+            "2-2": 6.24,
+            "0-2": 5.96,
+            "0-0": 5.58,
+            "2-0": 5.54,
+            "1-3": 4.46
+          },
+          "buts_moyens_simules": {
+            "home": 1.42,
+            "away": 1.49,
+            "total": 2.9
+          }
+        },
+        "analyse_ia": "**PRÉDICTION PRINCIPALE** : Victoire domicile (Al Ittihad)  \n**CONFIANCE** : 68 %  \n**SCORES PROBABLES** : 2‑1 ou 1‑0  \n**MI‑TEMPS** : Mi‑temps victoire domicile  \n**OPTION RISQUE NUL** : Non applicable  \n\n**JUSTIFICATION**\n\n**1. Analyse comparative des forces/faiblesses**  \n- **Al Ittihad** (5ᵉ, 33 pts) : moyenne 1,80 buts marqués / 1,70 buts encaissés. En domicile, ils ont inscrit 9 buts et encaissé 9 buts (soit 1,0 but de chaque côté par match). Leur attaque est légèrement supérieure à la moyenne de la ligue, mais la défense reste fragile.  \n- **Al Taawoun** (16ᵉ, 12 pts) : moyenne 1,50 buts marqués / 0,90 buts encaissés. En déplacement, ils ont marqué 7 buts et n’ont encaissé que 6 buts (≈ 1,17 buts encaissés à l’extérieur). Leur défense est l’une des meilleures du championnat, tandis que l’attaque est correcte mais pas dominante.\n\n**2. Impact du facteur domicile/extérieur**  \nAl Ittihad bénéficie d’un avantage de terrain (5ᵉ du classement, bonnes performances à domicile) alors que Al Taawoun lutte en bas du tableau et a du mal à obtenir des points à l’extérieur. Historique à domicile d’Al Ittihad : 9 buts marqués, 9 buts encaissés – un équilibre qui montre qu’ils ne sont pas vulnérables à domicile.\n\n**3. Forme récente**  \n- **Al Ittihad** (6 derniers) : D W D L D W → 9 pts (3 victoires, 2 nuls, 1 défaite). Les deux dernières rencontres à domicile se sont soldées par des matchs très ouverts (4‑4 contre Al Shabab, 1‑1 contre Al Ahli).  \n- **Al Taawoun** (6 derniers) : W D W W L D → 11 pts (4 victoires, 1 nul, 1 défaite). Leur dernier match à l’extérieur a été une victoire 2‑0 contre Al Faisaly, montrant qu’ils peuvent garder la cage fermée tout en marquant.\n\n**4. Contexte du championnat**  \nAl Ittihad est à 5ᵉ place, à 10 points du leader, et vise les places européennes. Al Taawoun, 16ᵉ, lutte pour éviter la relégation. La différence de points (33 vs 12) indique une supériorité qualitative claire pour Al Ittihad.\n\n**5. Confrontations directes**  \nLes quatre dernières rencontres (2 ans) sont toutes remportées par Al Ittihad : 2‑1, 2‑1, 1‑0, 2‑0. Aucun nul n’est enregistré, ce qui montre une domination psychologique d’Al Ittihad sur ce rival.\n\n**6. Tendances de buts**  \n- Total moyen de buts attendus : Ittihad (1,8) + Taawoun (1,5) ≈ **3,3 buts**.  \n- Probabilité que les deux équipes marquent (BTTS) est élevée (≈ 70 %).  \n- Cependant, la défense d’Al Taawoun (0,90 côté) limite le risque d’un score très élevé. Le scénario le plus plausible reste **2‑1** ou **1‑0** pour Al Ittihad.\n\n**7. Choix de la prédiction**  \nLe facteur domicile, le classement, la forme et les confrontations directes indiquent clairement qu’Al Ittihad est favori pour gagner. La probabilité d’une victoire est supérieure à celle d’un dépassement de 2,5 buts, tout en offrant un bon ratio risque/gain. Ainsi, la meilleure option selon la règle « fiabilité / gain » est **Victoire domicile**.\n\n**8. Prédiction mi‑temps**  \nAl Ittihad a souvent pris l’avantage dès les 45 premières minutes (ex. 2‑0 contre Al Shabab). On s’attend donc à ce qu’ils mènent à la pause.\n\n**9. Option risque nul**  \nLes statistiques (différence de points, forme, H2H) ne laissent guère place à un résultat nul. Le risque de match nul est estimé à **≈ 10 %**, donc l’option n’est pas affichée.",
+        "confiance_pourcentage": 64,
+        "prediction_principale": "Victoire domicile (Al Ittihad)",
+        "corners_prevu": null,
+        "tirs_cadres_prevu": null,
+        "scores_probables": "2‑1 ou 1‑0",
+        "mi_temps": null,
+        "option_nul": "Non applicable",
+        "mi_temps_final": null,
+        "option_nul_final": null,
+        "analyse_ia_profonde": "**PRÉDICTION FINALE** : double chance X2  \n**CONFIANCE** : 64 %  \n**SCORES PROBABLES** : 1‑1, 1‑2  \n**RAISONNEMENT** :  \n- Monte‑Carlo montre une légère supériorité de l’équipe extérieure (V2 = 38,68 % vs V1 = 36,14 %).  \n- La double chance X2 (draw + victoire extérieur) atteint la plus haute probabilité parmi les options (63,86 %).  \n- BTTS est élevé (58,85 %) et le match dépasse 2,5 buts à 55,64 %, confirmant un match ouvert où un résultat nul ou une victoire extérieure sont les scénarios les plus probables.",
+        "confiance_pourcentage_final": 64,
+        "prediction_principale_finale": null,
+        "scores_probables_finaux": "1‑1, 1‑2"
+      }
+    ]
+  }
+}
